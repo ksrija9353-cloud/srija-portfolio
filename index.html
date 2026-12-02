@@ -1,0 +1,588 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Document metadata and responsive viewport -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>K Srija | B.Tech CSE Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of K Srija, a second-year B.Tech Computer Science and Engineering student building practical web and software projects."
+    />
+    <meta property="og:title" content="K Srija | B.Tech CSE Portfolio" />
+    <meta
+      property="og:description"
+      content="Portfolio of K Srija, a second-year B.Tech Computer Science and Engineering student building practical web and software projects."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google Fonts: Fraunces for display accents and Plus Jakarta Sans for clean UI/body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- External stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Skip link for keyboard accessibility -->
+    <a class="skip-link" href="#home">Skip to main content</a>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="site-header" id="site-header">
+      <div class="container nav-container">
+        <a href="#home" class="brand-logo">K Srija</a>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#achievements" class="nav-link">Achievements</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Mobile hamburger toggle button (visible at max-width 700px) -->
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-controls="primary-nav"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- 1. Home / Introduction Section -->
+      <section id="home" class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="section-eyebrow">Computer Science &amp; Engineering</p>
+            <h1 class="hero-title">K Srija</h1>
+            <p class="hero-subtitle">
+              Second-year B.Tech Computer Science and Engineering student.
+            </p>
+            <p class="hero-tagline">
+              &ldquo;Turning real-world problems into working web projects.&rdquo;
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">View Projects</a>
+            </div>
+          </div>
+
+          <!-- Architectural summary card balancing the desktop hero -->
+          <aside class="hero-summary-card" aria-label="Student profile highlights">
+            <div class="summary-header">
+              <span class="monogram" aria-hidden="true">KS</span>
+              <div>
+                <h2 class="summary-name">Academic Snapshot</h2>
+                <p class="summary-meta">REVA University &middot; Bengaluru</p>
+              </div>
+            </div>
+
+            <dl class="summary-details">
+              <div class="summary-row">
+                <dt>Program</dt>
+                <dd>B.Tech CSE (2025 &ndash; 2029)</dd>
+              </div>
+              <div class="summary-row">
+                <dt>CGPA</dt>
+                <dd class="tabular-nums">8.7 / 10</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Focus Areas</dt>
+                <dd>Full-Stack Web &amp; Core DSA</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Location</dt>
+                <dd>Ballari, Karnataka, India</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Availability</dt>
+                <dd>Open to Software Internships</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 2. About Section -->
+      <section id="about" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-eyebrow">Profile</p>
+            <h2 class="section-title">About Me</h2>
+          </div>
+
+          <div class="about-layout">
+            <div class="card about-card">
+              <p class="about-bio">
+                Second-year B.Tech CSE student with a solid base in C, Python and
+                data structures, and hands-on experience building responsive web
+                applications with HTML, CSS, JavaScript and React. Seeking an
+                internship to apply full-stack and problem-solving skills.
+              </p>
+
+              <div class="about-statements">
+                <div class="statement-block">
+                  <h3 class="subheading">Learning Philosophy</h3>
+                  <p class="statement-quote">
+                    &ldquo;I believe in continuous learning and building things that
+                    make a practical impact.&rdquo;
+                  </p>
+                </div>
+
+                <div class="statement-block">
+                  <h3 class="subheading">Career Goal</h3>
+                  <p class="statement-text">
+                    Become a Software Development Engineer and build intelligent,
+                    scalable software.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-side-grid">
+              <div class="card">
+                <h3 class="card-title">Languages Known</h3>
+                <ul class="language-list">
+                  <li>
+                    <span class="lang-name">Telugu</span>
+                    <span class="lang-level">Native</span>
+                  </li>
+                  <li>
+                    <span class="lang-name">English</span>
+                    <span class="lang-level">Professional</span>
+                  </li>
+                  <li>
+                    <span class="lang-name">Kannada</span>
+                    <span class="lang-level">Professional</span>
+                  </li>
+                  <li>
+                    <span class="lang-name">Hindi</span>
+                    <span class="lang-level">Basic</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="card">
+                <h3 class="card-title">Strengths</h3>
+                <ul class="chip-list">
+                  <li class="chip">Problem Solving</li>
+                  <li class="chip">Critical Thinking</li>
+                  <li class="chip">Self-Motivation</li>
+                  <li class="chip">Continuous Learning</li>
+                  <li class="chip">Adaptability</li>
+                </ul>
+              </div>
+
+              <div class="card">
+                <h3 class="card-title">Currently Learning</h3>
+                <ul class="chip-list">
+                  <li class="chip">DSA</li>
+                  <li class="chip">OOP in C++</li>
+                  <li class="chip">ML Fundamentals</li>
+                  <li class="chip">Web Development</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Education Section -->
+      <section id="education" class="section">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-eyebrow">Academic Background</p>
+            <h2 class="section-title">Education</h2>
+          </div>
+
+          <article class="card education-card">
+            <div class="education-top">
+              <div>
+                <h3 class="education-degree">
+                  B.Tech, Computer Science and Engineering
+                </h3>
+                <p class="education-school">REVA University, Bengaluru</p>
+              </div>
+              <div class="education-meta">
+                <span class="meta-item tabular-nums">2025 &ndash; 2029</span>
+                <span class="meta-divider" aria-hidden="true">&middot;</span>
+                <span class="meta-item meta-highlight tabular-nums">
+                  CGPA 8.7/10
+                </span>
+              </div>
+            </div>
+
+            <div class="coursework-block">
+              <h4 class="subheading">Relevant Coursework</h4>
+              <ul class="chip-list">
+                <li class="chip">C Programming</li>
+                <li class="chip">Data Structures</li>
+                <li class="chip">Python for Data Science</li>
+                <li class="chip">Web Development</li>
+                <li class="chip">SQL and DBMS</li>
+                <li class="chip">Principles of Artificial Intelligence</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. Technical Skills Section -->
+      <section id="skills" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-eyebrow">Capabilities</p>
+            <h2 class="section-title">Technical Skills</h2>
+          </div>
+
+          <div class="skills-grid">
+            <article class="card skill-card">
+              <h3 class="card-title">Languages</h3>
+              <ul class="chip-list">
+                <li class="chip">C</li>
+                <li class="chip">Python</li>
+                <li class="chip">SQL</li>
+                <li class="chip">JavaScript</li>
+                <li class="chip">HTML5</li>
+                <li class="chip">CSS3</li>
+              </ul>
+            </article>
+
+            <article class="card skill-card">
+              <h3 class="card-title">Frameworks &amp; Libraries</h3>
+              <ul class="chip-list">
+                <li class="chip">React</li>
+                <li class="chip">Vite</li>
+                <li class="chip">Responsive Design (Media Queries)</li>
+              </ul>
+            </article>
+
+            <article class="card skill-card">
+              <h3 class="card-title">Databases &amp; Backend</h3>
+              <ul class="chip-list">
+                <li class="chip">MySQL</li>
+                <li class="chip">Supabase (PostgreSQL)</li>
+              </ul>
+            </article>
+
+            <article class="card skill-card">
+              <h3 class="card-title">Tools &amp; Platforms</h3>
+              <ul class="chip-list">
+                <li class="chip">Git</li>
+                <li class="chip">GitHub</li>
+                <li class="chip">VS Code</li>
+                <li class="chip">Vercel</li>
+                <li class="chip">npm</li>
+                <li class="chip">Microsoft 365</li>
+              </ul>
+            </article>
+
+            <article class="card skill-card skill-card-wide">
+              <h3 class="card-title">Core Concepts</h3>
+              <ul class="chip-list">
+                <li class="chip">Data Structures</li>
+                <li class="chip">Pointers</li>
+                <li class="chip">Debugging</li>
+                <li class="chip">Form Validation (Regex)</li>
+                <li class="chip">Problem Solving</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Projects Section -->
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-eyebrow">Selected Work</p>
+            <h2 class="section-title">Projects</h2>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project 1 -->
+            <article class="card project-card">
+              <div class="project-body">
+                <h3 class="project-title">Todo App</h3>
+                <p class="project-desc">
+                  A task management app to add, update and delete daily tasks.
+                </p>
+              </div>
+              <div class="project-actions">
+                <a
+                  href="https://github.com/ksrija9353-cloud/todo_app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  GitHub
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="card project-card">
+              <div class="project-body">
+                <h3 class="project-title">RoadAid Web</h3>
+                <p class="project-desc">
+                  A roadside breakdown assistance website that helps drivers find
+                  a nearby mechanic, get a price quote and request a tow.
+                </p>
+              </div>
+              <div class="project-actions">
+                <a
+                  href="https://github.com/ksrija9353-cloud/roadaid-web"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  GitHub
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="card project-card">
+              <div class="project-body">
+                <h3 class="project-title">Booking Tickets</h3>
+                <p class="project-desc">
+                  A web page to book tickets using a booking form.
+                </p>
+              </div>
+              <div class="project-actions">
+                <a
+                  href="https://github.com/ksrija9353-cloud/booking_tickets"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  GitHub
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article class="card project-card">
+              <div class="project-body">
+                <h3 class="project-title">E-Portfolio</h3>
+                <p class="project-desc">
+                  My personal portfolio website built with HTML, CSS and
+                  JavaScript and deployed on Vercel.
+                </p>
+              </div>
+              <div class="project-actions">
+                <a
+                  href="https://github.com/ksrija9353-cloud/e-portfolio-1-final"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  GitHub
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 5 -->
+            <article class="card project-card">
+              <div class="project-body">
+                <h3 class="project-title">Git Workflow Demo</h3>
+                <p class="project-desc">
+                  A practice repository demonstrating the Git workflow: commits,
+                  branches and merging.
+                </p>
+              </div>
+              <div class="project-actions">
+                <a
+                  href="https://github.com/ksrija9353-cloud/git-workflow-demo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  GitHub
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 6 -->
+            <article class="card project-card">
+              <div class="project-body">
+                <h3 class="project-title">IPL Ticket Booking</h3>
+                <p class="project-desc">
+                  A web page to book IPL match tickets.
+                </p>
+              </div>
+              <div class="project-actions">
+                <a
+                  href="https://github.com/ksrija9353-cloud/ipl-ticket-booking"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  GitHub
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 7 -->
+            <article class="card project-card">
+              <div class="project-body">
+                <h3 class="project-title">Match Booking App</h3>
+                <p class="project-desc">
+                  A web app to view matches and book tickets.
+                </p>
+              </div>
+              <div class="project-actions">
+                <a
+                  href="https://github.com/ksrija9353-cloud/match-booking-app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  GitHub
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 8 -->
+            <article class="card project-card">
+              <div class="project-body">
+                <h3 class="project-title">Graphics Editor</h3>
+                <p class="project-desc">
+                  A menu-driven C program to draw, modify and delete lines,
+                  circles, rectangles and triangles on a character-based canvas.
+                </p>
+              </div>
+              <div class="project-actions">
+                <a
+                  href="https://github.com/ksrija9353-cloud/graphics-editor"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  GitHub
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Certifications and Achievements Section -->
+      <section id="achievements" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-eyebrow">Credentials &amp; Activities</p>
+            <h2 class="section-title">Certifications and Achievements</h2>
+          </div>
+
+          <div class="two-col-grid">
+            <article class="card">
+              <h3 class="card-title">Certifications</h3>
+              <ul class="credential-list">
+                <li>
+                  <strong>IBM:</strong> Data Analysis with Python, Data
+                  Visualization with Python, Python 101 for Data Science
+                </li>
+                <li>
+                  <strong>Wadhwani Foundation:</strong> Employability Skills Program
+                  Certification
+                </li>
+                <li>
+                  <strong>Udemy:</strong> Data Structures and Algorithms course in
+                  Python
+                </li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h3 class="card-title">Achievements</h3>
+              <ul class="credential-list">
+                <li>Participated in Smart India Hackathon (SIH)</li>
+                <li>Participated in SAP Hackathon</li>
+                <li>Member of the Alumni Club, REVA University</li>
+                <li>Attended an IoT workshop on industrial automation</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Contact Section -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-eyebrow">Get in Touch</p>
+            <h2 class="section-title">Contact</h2>
+          </div>
+
+          <div class="contact-grid">
+            <a href="mailto:25020102487@reva.edu.in" class="card contact-card">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">25020102487@reva.edu.in</span>
+            </a>
+
+            <a href="mailto:ksrija9353@gmail.com" class="card contact-card">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">ksrija9353@gmail.com</span>
+            </a>
+
+            <a
+              href="https://linkedin.com/in/k-srija-7a4345384"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="card contact-card"
+            >
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">linkedin.com/in/k-srija-7a4345384</span>
+            </a>
+
+            <a
+              href="https://github.com/ksrija9353-cloud"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="card contact-card"
+            >
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">github.com/ksrija9353-cloud</span>
+            </a>
+
+            <div class="card contact-card contact-card-wide">
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Ballari, Karnataka, India</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer with automatically updated year -->
+    <footer class="site-footer">
+      <div class="container footer-container">
+        <p class="footer-copy">
+          &copy; <span id="current-year"></span> K Srija. All rights reserved.
+        </p>
+        <a href="#home" class="footer-top-link">Back to top</a>
+      </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
